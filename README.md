@@ -43,17 +43,17 @@ sql-support-troubleshooting-labs/
     └── README.md
 ```
 
-## Exercise Breakdown
+## Exercises
 
-| File | Topics Covered |
-|---|---|
-| 01-basic-queries.sql | SELECT, FROM, WHERE |
-| 02-filtering-and-sorting.sql | AND, OR, LIKE, ORDER BY, COUNT |
-| 03-joins.sql | INNER JOIN, LEFT JOIN, multiple-table joins |
-| 04-aggregation-and-grouping.sql | COUNT, GROUP BY, HAVING |
-| 05-subqueries.sql | Subqueries and AVG |
-| 06-null-and-case.sql | NULL handling and CASE statements |
-| 07-support-troubleshooting.sql | Duplicate detection and support scenarios |
+| Exercise | Topics | Documentation |
+|---|---|---|
+| Exercise 1 | Basic SQL Queries | [View Exercise 1](exercises/01-basic-queries.md) |
+| Exercise 2 | Filtering and Sorting | [View Exercise 2](exercises/02-filtering-and-sorting.md) |
+| Exercise 3 | SQL Joins | [View Exercise 3](exercises/03-joins.md) |
+| Exercise 4 | Aggregation and Grouping | [View Exercise 4](exercises/04-aggregation-and-grouping.md) |
+| Exercise 5 | Subqueries | [View Exercise 5](exercises/05-subqueries.md) |
+| Exercise 6 | NULL Handling and CASE Statements | [View Exercise 6](exercises/06-null-and-case.md) |
+| Exercise 7 | SQL Support Troubleshooting | [View Exercise 7](exercises/07-support-troubleshooting.md) |
 
 ## Sample Database Structure
 
